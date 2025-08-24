@@ -144,6 +144,7 @@ export interface DataGroup {
   style?: string;
   subgroupOrder?: string | ((a: any, b: any) => number);
   title?: string;
+  treeLevel?: number;
   nestedGroups?: IdType[];
   subgroupStack?: SubGroupStackOptions | boolean;
   visible?: boolean;
